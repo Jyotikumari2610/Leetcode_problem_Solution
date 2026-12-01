@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0384-shuffle-an-array](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0384-shuffle-an-array) |
 | [0410-split-array-largest-sum](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0371-sum-of-two-integers) |
+| [0384-shuffle-an-array](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0384-shuffle-an-array) |
 | [0415-add-strings](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0384-shuffle-an-array](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0384-shuffle-an-array) |
 | [0705-design-hashset](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0706-design-hashmap) |
 | [1357-apply-discount-every-n-orders](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/1357-apply-discount-every-n-orders) |
@@ -444,4 +447,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0402-remove-k-digits) |
+## Randomized
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/0384-shuffle-an-array) |
 <!---LeetCode Topics End-->
