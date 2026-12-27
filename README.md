@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Jyotikumari2610/Leetcode_problem_Solution/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
